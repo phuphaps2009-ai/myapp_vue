@@ -3,7 +3,7 @@ import './assets/main.css'
 import { createApp } from 'vue'
 import { createPinia } from 'pinia'
 
-import App from './Todolist.vue'
+import App from './VuePractice1.vue'
 import router from './router'
 
 import 'vuetify/styles'
